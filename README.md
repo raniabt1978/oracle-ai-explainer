@@ -16,7 +16,7 @@ Oracle AI Audio Explainer is an intelligent system that analyzes Oracle database
 
 ### **🎬 Demo**
 
-https://github.com/user-attachments/assets/demo-video.mp4
+To be uploaded
 
 *Listen to a sample explanation of a complex Oracle schema*
 
@@ -44,12 +44,13 @@ graph TB
 
 * Core Oracle database connection and metadata extraction  
 * Basic LangChain integration with Claude  
-* Simple text-to-speech conversion  
-* Legacy pattern detection for common anti-patterns  
-* CLI interface for database analysis
+
 
 ### **🚧 In Progress (v0.2.0)**
 
+* Simple text-to-speech conversion  
+* Legacy pattern detection for common anti-patterns  
+* CLI interface for database analysis
 * Advanced explanation modes (Socratic, Storytelling, Debug)  
 * Web interface with real-time audio streaming  
 * Oracle Time Machine feature  
@@ -87,7 +88,7 @@ graph TB
 ### **Quick Start**
 
 \# Clone the repository  
-git clone https://github.com/yourusername/oracle-ai-audio-explainer.git  
+git clone https://github.com/raniabt1978/oracle-ai-audio-explainer.git  
 cd oracle-ai-audio-explainer
 
 \# Create virtual environment  
@@ -213,9 +214,8 @@ This project is licensed under the MIT License \- see the LICENSE file for detai
 
 ## **📬 Contact**
 
-**Author**: \[Your Name\]  
-**LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)  
-**Email**: your.email@example.com
+**Author**: Rania Bin Taleb
+**LinkedIn**: https://www.linkedin.com/in/rania-bin-taleb-93199137b/
 
 ---
 
